@@ -1,11 +1,13 @@
+
 import React, { useState } from 'react';
-import { 
-  ShieldCheck, Cpu, Database, Network, Globe, Award, ExternalLink, 
+import {
+  ShieldCheck, Cpu, Database, Network, Globe, Award, ExternalLink,
   ChevronRight, Calculator, ShoppingBag, CheckCircle, Search, ArrowRight,
   Layers, Lock, Server, FileText, CreditCard, RefreshCw, Terminal, Star, Wrench,
   Mail, Phone, MapPin, MessageSquare
 } from 'lucide-react';
-
+import CatalogoServicos from './components/CatalogoServicos';
+import AcademiaIA from './components/AcademiaIA';
 const SERVICES = [
   {
     id: 'pc-maintenance',
