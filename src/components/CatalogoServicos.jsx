@@ -4,7 +4,7 @@ export const servicosCatalogo = [
     categoria: 'Suporte Técnico',
     titulo: 'Manutenção de Computadores & Suporte',
     resumo:
-      'Reparação de PCs/Portáteis, remoção de vírus, otimização de sistema e assistência técnica local ou remota.',
+      'Reparação de PCs/Portáteis, remoção de vírus, otimização de sistema e assistência técnica local ou remota.', 
     formato: 'Remoto / Presencial (UK, PT & GW)',
     prazo: 'Diagnóstico rápido',
     itens: [
